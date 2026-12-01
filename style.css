@@ -106,11 +106,16 @@ body{
 
 /* sell-the-favorites */
 .favorites{
+    border-bottom: 1px solid black;
     min-height: 370px;
     background-color:
      #FDE24F;
     padding: 3px 2px;
     border-top: 1px solid black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
     & p{
         font-size:2.125rem;
         font-weight:600;
@@ -119,7 +124,9 @@ body{
 
     & .icon{
         display: flex;
-        gap: 1rem;
+        justify-content: space-between;
+        padding-bottom: 1rem;
+      
         img{
             max-width:120px;
             min-height:120px;
@@ -130,10 +137,44 @@ body{
 }
 
 
+/* features-section */
+.feature-section{
+    border-bottom: 1px solid black;
+}
+
+
+/* buy-sell section */
+.buy-sell-section{
+    display: flex;
+    & .buy-section{
+        border-left: 1px solid rgba(0, 0, 0, 0.608);
+      
+        & h2{
+          font-weight: 500;
+          font-size: 2.125rem;
+        
+          
+          
+        }
+        & .round-section{
+          
+            & .round{
+                display: flex;
+                gap: 1rem;
+                border: 1px solid black;
+                border: 1px solid rgb(13, 12, 12);
+    
+            }
+        }
+ }
+
+}
+
+
 /* sign-up section */
 .sign-up{
     background-color: #CFBAFF;
-    min-height: 600px;
+    min-height: 500px;
     display: flex;
     flex-direction: column;
     align-items: center;
