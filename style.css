@@ -273,7 +273,6 @@ body{
                 padding: 0.2rem 0.6rem;
                 align-items: center;
                 border: 1px solid black;
-                border: 1px solid rgb(13, 12, 12);
                 border-radius: 1rem;
                 
                 & img{
@@ -345,4 +344,198 @@ body{
         padding-bottom: 2rem;
         color:#ececece3;
     }
+}
+
+
+
+/* responsive  */
+
+@media(max-width:576px){
+    .header{
+        padding: 0.8rem;
+        & img{
+          max-width:100px;
+          height: auto;
+
+        }
+
+        & ul{ 
+            display: none;
+        }
+
+
+        & .buttons{
+
+            & .button2{
+               display: none;
+            }
+
+            & img{
+                padding-right: 1rem;
+            }
+
+        }
+    }
+
+
+    /* banner-section  */
+    .div{
+        min-height: 100%;
+        & .offer{
+            max-width: 90%;
+            min-height: auto;
+            padding: 1rem;
+            
+
+            & h1{
+                font-size: 1.4rem;
+            }
+
+            & .part-2{
+                & .filters{
+
+                    & select{
+                       padding: 0;
+                    }
+                }
+
+
+                & .offer-action{
+                    
+                    & input{
+                        width: 60%;
+                        padding:0.2rem;
+                    }
+
+                    & .find{
+                        padding:0.3rem 1rem;
+                        font-size: 0.8rem;
+                    }
+                }
+
+
+
+            }
+        }
+    }
+
+
+    /* sell-the favorites */
+    .favorites{
+        min-height: auto;
+        & p{
+            font-size: 1.5rem;
+        }
+
+
+        & .icon{
+            margin: 0.5rem 1.5rem;
+            & img{
+               max-width: 50px;
+               min-height: 50px;
+            }
+        }
+    }
+
+
+    /* features-section */
+    .feature-section{
+        padding-bottom: 1rem;
+        & h1{
+            font-size: 1.4rem;
+        }
+        & .feature-box{
+            flex-direction: column;
+            & .box{
+              max-width: 100%;
+              min-height: auto ;
+              padding: 0rem 3rem;  
+              
+            }
+
+        }
+
+        & .see{
+            font-size: 0.8rem;
+        }
+
+    }
+
+
+    /* buy-sell section */
+    .buy-sell-section{
+        flex-direction: column;
+        & .buy-section{
+            & h2{
+                font-size: 1.4rem;
+            }
+
+            & .round-section{
+                padding-bottom: 0;
+
+                & .round{
+                    padding: 0.4rem 0rem;
+                   margin-right: 2.4rem;
+                    gap:0.5rem;
+    
+                    & p{
+                        font-size: 0.8rem;
+                    }
+                }     
+            }
+
+        }
+    }
+
+    /* sign-up section */
+    .sign-up{
+        min-height: auto;
+        margin-top: 2rem;
+        & div{
+          font-size: 2rem;
+          padding: 2rem 2rem;
+        }
+
+        & button{
+            margin-bottom: 1.5rem;
+        }
+    }
+    
+    /* footer-section */
+    .footer-section{
+        max-height: auto;
+        padding-bottom: 2rem;
+        & .all-footer{
+            flex-direction: column;
+            padding: 0 1rem;
+            gap:0.rem;
+
+            & .pre{
+                & h1{
+                    font-size: 1.7rem;
+                    padding-bottom: 0;
+                }
+
+                & h2{
+                    font-size:1rem ;
+                }
+
+                & p{
+                    font-size: 0.6rem;
+                }
+
+        
+            }
+        }
+    }
+
+    & .div2{
+        padding: 1.2rem 1rem;
+        & .text{
+            font-size: 0.5rem;
+            padding: 0;
+        }
+    }
+
+
 }
